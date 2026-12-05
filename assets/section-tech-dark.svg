@@ -1,0 +1,32 @@
+<svg width="1200" height="100" viewBox="0 0 1200 100" xmlns="http://www.w3.org/2000/svg" role="img">
+
+<defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" style="stop-color:#0d1117"/>
+        <stop offset="50%" style="stop-color:#161b22"/>
+        <stop offset="100%" style="stop-color:#0d1117"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" style="stop-color:#e8790d"/>
+        <stop offset="50%" style="stop-color:#a371f7"/>
+        <stop offset="100%" style="stop-color:#39c5cf"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" style="stop-color:#161b22"/>
+        <stop offset="100%" style="stop-color:#0d1117"/>
+    </linearGradient>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+        <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+        <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+</defs>
+<rect width="1200" height="100" fill="url(#bgGrad)"/>
+<rect x="0" y="0" width="1200" height="2" fill="url(#accentGrad)"/>
+<g transform="translate(60, 50)">
+    <text x="0" y="6" font-family="'Segoe UI', sans-serif" font-size="28" fill="url(#accentGrad)" dominant-baseline="central">🛠</text>
+    <text x="50" y="6" font-family="'Segoe UI', sans-serif" font-size="28" font-weight="700" fill="#f0f6fc" dominant-baseline="central">Technology Stack</text>
+    <text x="50" y="38" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="400" fill="#8b949e" dominant-baseline="central">Java 17, Swing, Maven, JUnit, OpenCSV</text>
+    <rect x="50" y="48" width="250" height="2" rx="1" fill="url(#accentGrad)" opacity="0.5"/>
+</g>
+<rect x="0" y="98" width="1200" height="2" fill="url(#accentGrad)"/>
+</svg>
